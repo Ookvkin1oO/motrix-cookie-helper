@@ -1,0 +1,7 @@
+{
+  "name": "motrix-cookie-helper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "仅供本地用 node 做模块冒烟测试；Chrome 加载扩展时会忽略这个文件。"
+}
