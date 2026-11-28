@@ -11,3 +11,7 @@
     1. 复制仓库，chrome 插件管理页面开启 开发者模式。
     2. 点击 加载未打包的扩展程序。
     3. 导入 motrix-cookie-helper 文件夹。
+
+由 Deepseek V4.1 Flash 1017 编写。
+
+允许自由修改，自由使用。
